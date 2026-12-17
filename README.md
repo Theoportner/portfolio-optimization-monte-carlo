@@ -14,6 +14,10 @@ This project explores quantitative portfolio construction and risk-return analys
 - Sharpe ratio maximization among sampled portfolios
 - Financial data visualization
 
+## Results Visualization
+
+![Monte Carlo Portfolio Simulation](risk_return.png)
+
 ## Parameters
 
 - Investment universe: 10 US-listed equities
